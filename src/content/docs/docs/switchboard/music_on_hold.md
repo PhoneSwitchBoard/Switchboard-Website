@@ -44,11 +44,14 @@ A class keeps the **Class name** it was created with, so renaming it later does 
 
 Each queue has its own **Music on Hold** setting on the queue's page. It plays while a caller waits in the queue, and while an agent has them on hold afterwards. 
 
-### Parked calls and conferences
+### Parked calls, Follow Me and conferences
 
 Open the **Where it plays** tab on the Music on Hold page:
 
+![The Where it plays tab with the Follow Me row](/images/docs/music_on_hold/where_it_plays_follow_me.png)
+
 - **Parked calls**: the class every parking slot plays. Saving reloads the parking settings, so a caller already parked may hear the music start again.
+- **Follow Me**: from 1.24.0, the class a caller hears while an agent's Follow Me tries to reach them. It applies to every agent from the next call. If an agent's Follow Me names a class that no longer exists, the page says so and callers hear the built-in class until you choose one and save.
 - **Conferences**: from 1.20.0, set in the **Music** field under **Settings > System > General Settings**, on the **Conferences** tab. It plays while a participant waits alone, when **Play hold music to the first person in** is on; with it off, they hear silence until someone else joins. A class with no tracks can't be chosen there. In 1.19.x, the conference class is chosen on the **Where it plays** tab. See [Conferences](/docs/switchboard/conferences/).
 
 Anything you don't set plays the built-in class, listed as **default**.

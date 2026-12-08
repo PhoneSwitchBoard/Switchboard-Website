@@ -101,7 +101,7 @@ To set those properties that are not initialized, find the description and an ex
     <tr>
         <td>call_record</td>
         <td>ignore_list</td>
-        <td>Callee number that you want us to ignore in the Call Records list if you call him. E.g: 2171110000</td>
+        <td>Numbers whose calls are left out of the Call Records list, in both directions, separated by <code>;</code>. Each entry matches the number however it is written: <code>+18005551234</code> also matches <code>18005551234</code> and <code>8005551234</code>.</td>
     </tr>
     <tr>
         <td>contacts</td>

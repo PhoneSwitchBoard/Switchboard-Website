@@ -26,6 +26,8 @@ Administrators set up queues under `Settings` -> `Phone System` -> `Queues`. On 
 - **Maximum wait (seconds)** is how long a caller waits in the queue before the **Failover Destination** takes the call. The default is 72 seconds.
 - **Failover Destination** is where the call goes when nobody in the queue answers in time, for example a voicemail box, another queue, an [external number](/docs/switchboard/external_numbers/) or an [AI agent](/docs/switchboard/ai_agents/) (when AI agents are switched on).
 
+When the failover destination is a queue, the list offers only other queues, so callers always move on to somewhere new.
+
 The first ring always lasts the full Ring Timeout, even when the maximum wait is shorter. To send callers to the failover destination after about three rings, set both Ring Timeout and Maximum wait to 18.
 
 ![Queue maximum wait screenshot](/images/docs/queues/queue_maximum_wait.png)
@@ -45,6 +47,10 @@ To send calls nobody answers to an outside number, such as an answering service,
 ## Hold music
 
 The queue's **Music on Hold** setting chooses what callers hear while they wait, and while an agent has them on hold afterwards. See [Music on Hold](/docs/switchboard/music_on_hold/) to use your own audio.
+
+## Transferred queue calls
+
+When an agent transfers a call that came through a queue, and the colleague doesn't answer, the caller reaches that colleague's voicemail, as with any other transfer. See [Transfer Calls](/docs/switchboard/transfers/).
 
 ## Members who answer on a mobile
 
@@ -70,3 +76,5 @@ The email names the caller from your Contacts, says whether they were verified a
 | No contact has the number | Incoming Support Call from an Unknown Caller +14155550101 |
 
 (Guess) marks the first of the contacts that share the number. The caller may be any of them.
+
+The email's **Open call record** link opens Call Records with that call's details, including the recording player.

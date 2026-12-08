@@ -29,16 +29,15 @@ Options are saved as soon as you add or remove them, and the **Menu Options** ta
 
 ### Choose what callers hear at a voicemail option
 
-When the destination is a voicemail box, choose a **Greeting**:
+When the destination is a voicemail box, choose a **Voicemail greeting**:
 
-| Greeting | What the caller hears |
-|---|---|
-| **Instructions Only** (the default) | No greeting, then the "record your message after the tone" instructions and the beep. |
-| **Unavailable** | The mailbox's unavailable greeting, then the beep. |
-| **Busy** | The mailbox's busy greeting, then the beep. |
-| **No Message** | Only the beep. |
+- **Greeting, then instructions**: the mailbox's greeting, then the "Please leave your message after the tone" instructions.
+- **Greeting only**: the mailbox's greeting, then the tone.
+- **Instructions only**: the instructions, then the tone.
 
-From SwitchBoard 1.23.0, each voicemail option plays exactly the greeting chosen for it, in both kinds of phone menu.
+The field starts on the choice set for every mailbox in **General Settings**. See [Voicemail](/docs/switchboard/voicemails/#choose-what-callers-hear-before-the-tone).
+
+*These choices are from SwitchBoard 1.24.0.* Options created earlier keep what they played before, and the options list may show them as **Busy** or **No Message**. Edit an option to move it to one of the three choices.
 
 The menu's **Fallback Destination**, where callers go after three wrong keys or no key at all, has no greeting choice. When it is a voicemail box, the mailbox's own setting decides whether callers hear the instructions.
 
