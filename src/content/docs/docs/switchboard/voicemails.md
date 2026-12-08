@@ -25,3 +25,31 @@ When a caller listens to their messages by phone, SwitchBoard announces when eac
 **Use System Default** uses your phone system's standard announcement.
 
 A mailbox set up before 1.23.0 may show its old value followed by *not recognized*. That value doesn't change the announcement: pick one of the listed time zones and save. Saving the form without changing it keeps the old value.
+
+## Choose what callers hear before the tone
+
+*Available from SwitchBoard 1.24.0.*
+
+When a caller reaches a mailbox, they can hear the mailbox's recorded greeting, the "Please leave your message after the tone" instructions, or both. Choose one of:
+
+- **Greeting, then instructions** (the default)
+- **Greeting only**
+- **Instructions only**
+
+**For every mailbox:** go to `Settings` -> `System` -> `General Settings` and pick the choice under **Voicemail greeting**, then click **Update**.
+
+![The Voicemail greeting setting](/images/docs/voicemails/voicemail_greeting_settings.png)
+
+**For one mailbox:** edit the mailbox and set **Voicemail greeting**. **Use system default** follows the setting above.
+
+![The Voicemail greeting field on a mailbox](/images/docs/voicemails/mailbox_greeting.png)
+
+**For a phone menu option** that sends callers to voicemail: the option has its own **Voicemail greeting** field with the same three choices. See [Phone Menus (IVR)](/docs/switchboard/ivr/).
+
+The setting also applies when an agent sends a call to voicemail from the dashboard. To record a greeting, dial `*98` and the mailbox number. A temporary greeting, while one is recorded, plays first with every choice, in place of the greeting.
+
+## Voicemail notifications
+
+A mailbox can email each new message to the address in its **Email** field. Tick **Attach voicemail recordings to email notifications** to include the recording.
+
+SMS alerts for voicemail were removed in SwitchBoard 1.24.0, because carriers are shutting down the email-to-text gateways they depended on. Email notifications are unchanged.

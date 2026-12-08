@@ -32,6 +32,16 @@ From SwitchBoard 1.23.0, the **Customer ID** fields (in this form, in the Call R
 
 You will receive an email every time you fill out a Call Record, with all the feedback details included in the comments. This way, if you ever want to search for a conversation by topic, we recommend searching using your email client's filters.
 
+## Phone numbers in call records
+
+*Available from SwitchBoard 1.24.0.*
+
+Call records keep outside numbers in international format, with the `+` and the country code, for calls in both directions. Searching call history by number finds incoming and outgoing calls alike. Older outgoing records for North American numbers were updated to match.
+
+### Hide calls with a number
+
+Calls with a number on the **ignore list** are left out of Call Records. An administrator sets the list in **Interface Config**, as `call_record` / `ignore_list`, with entries separated by `;`. An entry matches the number however it's written: `+18005551234` also matches `18005551234` and `8005551234`, for calls in both directions.
+
 ## Check the quality of a call
 
 *Available from SwitchBoard 1.23.0.*

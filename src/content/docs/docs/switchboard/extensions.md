@@ -12,6 +12,20 @@ Use the `Create Agent` button to easily add a new agent. Please note that an age
 
 ![Screenshot: Create Agent](/images/docs/extensions/create_agent.png)
 
+## Disable an agent
+
+*Available from SwitchBoard 1.24.0.*
+
+Agents can't be deleted, because their call records and voicemail stay filed under them. When someone leaves, disable their agent instead. Only administrators can disable or re-enable agents, and you can't disable your own account.
+
+1. Go to `Settings` -> `Users & Devices` -> `Agents` and click **Disable** next to the agent.
+2. The confirmation lists everything that still sends calls to them, such as inbound routes, phone menu options, queue failovers and Time Conditions, with a link to each. Those keep sending calls to the agent's phones, Follow Me and voicemail, which stay as they are.
+3. Change where each of those sends calls, or click **Disable anyway** and change them later.
+
+A disabled agent can't sign in by any method and is removed from their queues. Disabled agents are listed after the others, with **Rename** and **Re-enable** buttons. A disabled agent that still receives calls is flagged **Still receives calls from**, with the list of places.
+
+To add someone new with a disabled agent's email address, re-enable that agent instead, or use another email address.
+
 ## View list of Extensions or Endpoints
 
 Go to `Settings` -> `Users & Devices` -> `Extensions`, where you will find a list of all the existing extensions and their current connection status to the telephone system.
@@ -47,6 +61,10 @@ To create a mobile extension go to `My Settings` -> `Create Extension`. Choose M
 ![Screenshot: Remote Extension](/images/docs/extensions/mobile_extension.png)
 
 The system will treat your cell phone as another extension, but internally there are some differences when connecting a call, since it will have an extra channel to connect with your device.
+
+When a call to your mobile extension isn't answered within 30 seconds, or the phone is busy or off, the caller can leave you a voicemail, just as with a desk phone. The message shows the caller's own number. Calls from a queue, or invitations to a conference, don't go to voicemail this way.
+
+You can also transfer calls from your mobile's keypad. See [Transfer Calls](/docs/switchboard/transfers/).
 
 Remember that you can work with your cell phone if you make and answer calls from the **Switchboard Cloud™** Interface (not from your cell phone).
 
