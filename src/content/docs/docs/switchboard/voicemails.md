@@ -50,6 +50,49 @@ The setting also applies when an agent sends a call to voicemail from the dashbo
 
 ## Voicemail notifications
 
-A mailbox can email each new message to the address in its **Email** field. Tick **Attach voicemail recordings to email notifications** to include the recording.
+A mailbox can email each new message to the address in its **Email** field. Tick **Attach voicemail recordings to email notifications** to include the recording. To add the transcript of each message to these emails, see [Email each voicemail with its transcript](#email-each-voicemail-with-its-transcript).
 
 SMS alerts for voicemail were removed in SwitchBoard 1.24.0, because carriers are shutting down the email-to-text gateways they depended on. Email notifications are unchanged.
+
+## Transcribe every voicemail automatically
+
+*Available from SwitchBoard 1.25.0.*
+
+SwitchBoard can turn each new voicemail into text as soon as it arrives, with your default transcription engine. Only administrators can change this setting.
+
+1. Go to **Settings > AI > AI Providers**.
+2. In the **Automatic processing** panel, turn on **Transcribe every voicemail automatically**. It is off by default.
+
+The switch needs an active AI provider that can transcribe. Without one, it can't be turned on and says why. It is separate from **Transcribe every call automatically**: each one can be on or off without the other.
+
+With it off, a voicemail is only transcribed when someone opens its details and clicks **Transcribe**.
+
+A voicemail's transcript can be seen by the people who can open that voicemail, and by administrators. Transcripts are produced automatically and may contain mistakes.
+
+### Read a voicemail's transcript
+
+Open a voicemail's details from your mailbox. Under **Voicemail Transcripts**, the most recent completed transcript is already selected and its text is shown. Choose another one from the list to read an older transcript.
+
+![The Voicemail details window, with the newest completed transcript shown under Voicemail Transcripts](/images/docs/voicemails/voicemail_details_transcript.png)
+
+## Email each voicemail with its transcript
+
+*Available from SwitchBoard 1.25.0.*
+
+SwitchBoard can send the voicemail emails itself, with the transcript of the message. Only administrators can change this setting.
+
+1. Go to `Settings` -> `System` -> `General Settings`.
+2. In **Voicemail settings**, under **Notification emails**, tick **Send voicemail emails from SwitchBoard, with the transcript**.
+3. Click **Update**.
+
+Each mailbox with an address in its **Email** field then gets one email per new voicemail, from SwitchBoard, in place of the standard voicemail email. The email shows who called, the mailbox, when the message was left and its length, and the transcript when there is one. When the mailbox has **Attach voicemail recordings to email notifications** ticked, the recording is attached.
+
+When [automatic voicemail transcription](#transcribe-every-voicemail-automatically) is on, the email waits for the transcript, for up to about five minutes. It also works with transcription off: the email is then sent straight away, without a transcript. If a transcription fails, the email says that no transcript is available.
+
+The **Open the voicemail** button in the email opens your mailbox with that voicemail's details, after you sign in. It only opens voicemails in mailboxes you can already see. If the voicemail was deleted after the email went out, SwitchBoard says *This voicemail is no longer available* and opens the mailbox.
+
+Untick the box and click **Update** to go back to the standard voicemail email, without a transcript.
+
+:::note
+The setting can't be turned on while a mailbox with an email address is set to delete each message once it is emailed, because SwitchBoard would have nothing left to send. The page names those mailboxes. Ask support to turn that option off first.
+:::

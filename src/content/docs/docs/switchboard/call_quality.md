@@ -45,6 +45,7 @@ Calls shorter than about 5 seconds are listed as **Too short** and not rated, be
 Click an agent's name to see their calls, newest first, 50 per page. Each call shows:
 
 - **Connection**: Good, Fair, Poor or Too short.
+- **Extension**: the extension that carried the call, such as the agent's web phone or a desk phone, so a poor connection can be traced to one device. From SwitchBoard 1.25.0, also shown for calls recorded earlier.
 - **Lost from agent**: audio from the agent that didn't reach SwitchBoard. This is what callers hear as the agent breaking up.
 - **Lost to agent**: audio on its way to the agent that didn't arrive. This is what the agent hears as the caller breaking up.
 - **Jitter**: how unevenly the audio arrived.
@@ -59,7 +60,7 @@ From **Calls > Call Records**, open the menu next to a call's **View** button an
 
 ![The Call quality option in a call record's menu](/images/docs/call_quality/call_record_menu.png)
 
-The page lists each agent phone that took part in the call, with the same measurements as above. A call with no measurements, for example one that was never answered by an agent's own phone, shows an empty page.
+The page lists each agent phone that took part in the call, with its extension and the same measurements as above. A call with no measurements, for example one that was never answered by an agent's own phone, shows an empty page.
 
 ![The call quality of one call, with one agent rated poor](/images/docs/call_quality/one_call.png)
 

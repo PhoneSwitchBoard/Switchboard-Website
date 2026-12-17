@@ -6,6 +6,26 @@ This page summarises each change to the SwitchBoard Cloud™ [Privacy Policy](ht
 
 For a material change to the Terms of Service, we give at least 30 days' notice by email or in SwitchBoard, and the change takes effect at the start of your next renewal term (on the stated date for free trials). We also tell customers before a new service provider starts handling their data.
 
+## SwitchBoard 1.25.0
+
+**Takes effect:** [DATE TO CONFIRM]
+
+SwitchBoard 1.25.0 can [transcribe every new voicemail automatically](/docs/switchboard/voicemails/#transcribe-every-voicemail-automatically) and can [send the voicemail email itself, with the transcript](/docs/switchboard/voicemails/#email-each-voicemail-with-its-transcript). The [Privacy Policy](https://www.switchboard.cloud/privacy) now describes both. Each is off until you turn it on.
+
+### Privacy Policy
+
+- **Service providers** (section 5): the speech-to-text providers now transcribe voicemail audio as well as call recordings. Voicemails could already be transcribed by hand; now they can also be transcribed automatically.
+- **Service providers** (section 5): Amazon SES, which already delivers SwitchBoard's email, now also delivers voicemail notifications. They carry the caller's name and number, the transcript and, if the mailbox is set to attach it, the recording.
+- No new service provider.
+
+### Terms of Service
+
+No change.
+
+### Security Policy
+
+No change.
+
 ## SwitchBoard 1.23.0
 
 **Takes effect:** November 25, 2026
