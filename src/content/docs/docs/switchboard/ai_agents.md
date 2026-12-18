@@ -105,7 +105,7 @@ SwitchBoard creates one webhook in your OpenAI project, so OpenAI tells SwitchBo
 
 *Available from SwitchBoard 1.25.0.*
 
-- **It greets the caller first.** The agent says its **Greeting** as soon as the call connects, about a second and a half after answering, so callers know right away they have reached it. Leave the greeting empty for the agent to wait for the caller to speak first.
+- **It greets the caller first.** The agent says its **Greeting** as soon as the call connects, about a second and a half after answering, so callers know right away they have reached it.
 - **It hangs up after saying goodbye.** When the caller says goodbye or wants to leave, the agent says goodbye and ends the call a few seconds later, even if it has not collected every answer yet. This needs **Let the agent end the call when it is done** to be on. Turned off, the call only ends when the caller hangs up.
 - **It runs on GPT-Live-1.1**, OpenAI's newest GPT-Live model, which transcribes callers more accurately and keeps a steadier voice across languages. There is nothing to change: every GPT-Live agent uses it.
 
