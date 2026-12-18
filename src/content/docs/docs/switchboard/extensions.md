@@ -71,3 +71,23 @@ Remember that you can work with your cell phone if you make and answer calls fro
 It's important that you tell the application which of your extensions you're currently connected from. To do this, easily configure your Primary extension in the dashboard at the top right, as you can see in the image below.
 
 ![Screenshot: Set Primary Extension](/images/docs/extensions/primary_extension.png)
+
+## See which extension the web phone uses
+
+*Available from SwitchBoard 1.25.0.*
+
+Once the web phone is connected, its header shows the extension it is using next to the connection status, for example **Connected · Ext 8101**, in the full phone and in the popout. Hover it to see the extension with the name on the account. After you click **Disconnect**, the header shows **Disconnected**, without an extension.
+
+## Change your password
+
+*Available from SwitchBoard 1.25.0.*
+
+1. Open your account menu at the bottom of the left menu and choose **My Settings**.
+2. In **Security**, enter your **Current password**, then the **New password** twice (**New password** and **Confirm new password**).
+3. Click **Submit**. You are signed out, and you sign in again with the new password.
+
+The new password must be different from the current one and contain at least one lowercase letter, one uppercase letter, one digit and one special character, with 8 to 20 characters. This is the same rule as when you set your first password or recover a forgotten one.
+
+After five wrong current passwords, SwitchBoard refuses every attempt for 15 minutes, even with the right password, and shows *Too many wrong attempts. Try again in 15 minutes*.
+
+If you have forgotten your current password, ask an administrator to click **Reset Password** for you under `Settings` -> `Users & Devices` -> `Agents`.
