@@ -28,6 +28,14 @@ This page lists, for each service, the kind of key to create and the permissions
 
 You can keep several keys for one service. The one marked **Default for this vendor** is used unless a feature has been set to use a different one. Use **Make default** to change it.
 
+### Test a saved key
+
+*Available from SwitchBoard 1.25.0.*
+
+Each saved key under **Credentials**, at the top of the service's page, has its own **Test** button. It checks the key as it is stored, without typing it in again, and shows the result under that key: whether the service accepted it and, where the service has permissions, which ones are allowed or missing. Keys that sign in through the service's own login page, such as Clio, and disconnected keys have no **Test** button.
+
+**Test Connection** on the form only tests what you type. If a field is empty, it points out the field instead of testing, for example after you click **Edit** on a saved key, which opens the form empty. Use **Test** next to the key to check it without typing it again.
+
 ### Twilio
 
 SwitchBoard uses Twilio for phone numbers, calls and text messages.
@@ -178,4 +186,21 @@ When you set up an AI agent, SwitchBoard checks each permission and tells you wh
 
 - **The key was refused.** Check that you copied all of it. Keys are shown only once, so if in doubt, create a new key and replace the old one.
 - **A feature fails but the key was accepted.** Compare the key's permissions with the list for that service above. If the service lets you edit the key, add the missing permission there and nothing changes in SwitchBoard. Otherwise create a new key and replace the old one.
+- **Checking a key.** Click **Test** next to the saved key to see whether the service still accepts it and which permissions are missing (from SwitchBoard 1.25.0).
 - **Replacing a key.** Click **Edit** next to the key under **API Integrations**, paste the new key and save. Features that use it switch over straight away.
+
+## See when each contact provider last synced
+
+*Available from SwitchBoard 1.25.0.*
+
+Contacts from another system, such as Clio or QuickBooks, are copied into SwitchBoard by a contact provider. To check that they are up to date, go to **Settings > Integrations > Contact Providers**. Only administrators can open this page.
+
+The **Last Sync** column shows, for each provider:
+
+- the date and time of the last successful sync, with how many contacts it brought in. Hover the date to see the exact time in UTC. **Never** means the provider has not synced yet;
+- **Syncing** while a sync is running. The page refreshes on its own until it finishes;
+- **Last sync failed** when the latest sync failed. Hover it to see why. The date still shows the last successful sync;
+- **Sync did not finish** when a sync started more than an hour ago and never completed. Hover it to see when it started;
+- **Full sync pending** when all of the provider's contacts will be fetched again at the next sync.
+
+Click **Sync Now** on a provider, or **Sync All**, to start a sync straight away.

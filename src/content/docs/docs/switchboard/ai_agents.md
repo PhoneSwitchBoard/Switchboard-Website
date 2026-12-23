@@ -101,6 +101,14 @@ The **Voice** list has GPT-Live's built-in voices. The voice cannot change durin
 
 SwitchBoard creates one webhook in your OpenAI project, so OpenAI tells SwitchBoard each time a call arrives (it is shared by every agent on the same key), then sets up the agent's extension. If a step fails, fix what the message says and click **Retry**.
 
+### How a GPT-Live agent starts and ends a call
+
+*Available from SwitchBoard 1.25.0.*
+
+- **It greets the caller first.** The agent says its **Greeting** as soon as the call connects, about a second and a half after answering, so callers know right away they have reached it.
+- **It hangs up after saying goodbye.** When the caller says goodbye or wants to leave, the agent says goodbye and ends the call a few seconds later, even if it has not collected every answer yet. This needs **Let the agent end the call when it is done** to be on. Turned off, the call only ends when the caller hangs up.
+- **It runs on GPT-Live-1.1**, OpenAI's newest GPT-Live model, which transcribes callers more accurately and keeps a steadier voice across languages. There is nothing to change: every GPT-Live agent uses it.
+
 ## Connect an agent you already built
 
 Use this when you build and manage the agent at your provider. SwitchBoard routes calls to it and files what comes back, but changes to the greeting, instructions or voice are made at the provider.
