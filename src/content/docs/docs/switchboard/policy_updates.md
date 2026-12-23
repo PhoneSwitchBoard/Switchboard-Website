@@ -8,7 +8,7 @@ For a material change to the Terms of Service, we give at least 30 days' notice 
 
 ## SwitchBoard 1.25.0
 
-**Takes effect:** [DATE TO CONFIRM]
+**Takes effect:** December 23, 2026
 
 SwitchBoard 1.25.0 can [transcribe every new voicemail automatically](/docs/switchboard/voicemails/#transcribe-every-voicemail-automatically) and can [send the voicemail email itself, with the transcript](/docs/switchboard/voicemails/#email-each-voicemail-with-its-transcript). The [Privacy Policy](https://www.switchboard.cloud/privacy) now describes both. Each is off until you turn it on.
 
@@ -28,7 +28,7 @@ No change.
 
 ## SwitchBoard 1.23.0
 
-**Takes effect:** November 25, 2026
+**Takes effect:** November 30, 2026
 
 SwitchBoard 1.23.0 adds an optional [Call Quality](/docs/switchboard/call_quality/) page that shows how well each agent's connection carried their calls. The [Privacy Policy](https://www.switchboard.cloud/privacy) now describes the data it keeps. Nothing is measured unless Call Quality is turned on for your SwitchBoard.
 
